@@ -7,3 +7,4 @@ Ultimate Compression is a mod created by VoidCallerZ. The main purpose of this m
 ***
 
 ### Table of Contents
+[Introduction](https://github.com/VoidCallerZ/UltimateCompression_1.18.1/wiki/Introduction)
