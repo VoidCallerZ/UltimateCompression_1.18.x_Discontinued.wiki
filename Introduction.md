@@ -1,1 +1,2 @@
-Welcome to the UltimateCompression_1.18.1 wiki!
+Ultimate Compression is primarily focused on storage. In large modpacks there are usually storage issues with loads of vanilla resources as all of them use it. With the help of Ultimate Compression loads of resources can be combined to create a compressed version.
+Apart from just storage, there are also Compressed Tools allowing for more durability and specific buffs.
