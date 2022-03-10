@@ -1,4 +1,4 @@
-# Items currently included in Ultimate Compression
+# Blocks currently included in Ultimate Compression
 
 ## Ores
 * (Deepslate) Compressed Coal Ore
