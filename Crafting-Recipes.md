@@ -25,7 +25,16 @@
 ![CraftingObsidianBlock](https://user-images.githubusercontent.com/33451969/157919771-d75c0117-a578-40cd-8307-6d716ad96755.png)
 
 ## Logs
+* 9x Acacia Log -> Compressed Acacia Log
+* 9x Birch Log -> Compressed Birch Log
+* 9x Dark Oak Log -> Compressed Dark Oak Log
+* 9x Jungle Log -> Compressed Jungle Log
+* 9x Oak Log -> Compressed Oak Log
+* 9x Spruce Log -> Compressed Spruce Log
+* 9x Crimson Stem -> Compressed Crimson Stem
+* 9x Warped Stem -> Compressed Warped Stem
 
+![CraftingAcaciaLog](https://user-images.githubusercontent.com/33451969/158029850-8d4082c5-a2e7-491f-ab02-8423ba32bd6b.gif)
 
 
 
