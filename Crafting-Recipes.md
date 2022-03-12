@@ -36,6 +36,17 @@
 
 ![CraftingAcaciaLog](https://user-images.githubusercontent.com/33451969/158029850-8d4082c5-a2e7-491f-ab02-8423ba32bd6b.gif)
 
+## Planks
+* 9x Acacia Planks -> Compressed Acacia Planks 
+* 9x Birch Planks -> Compressed Birch Planks 
+* 9x Dark Oak Planks -> Compressed Dark Oak Planks 
+* 9x Jungle Planks -> Compressed Jungle Planks 
+* 9x Oak Planks -> Compressed Oak Planks 
+* 9x Spruce Planks -> Compressed Spruce Planks 
+* 9x Crimson Planks -> Compressed Crimson Planks 
+* 9x Warped Planks -> Compressed Warped Planks 
+
+![CraftingAcaciaPlanks](https://user-images.githubusercontent.com/33451969/158033081-257a28d3-6f68-4a10-be8b-aa51d9607e59.gif)
 
 
 
