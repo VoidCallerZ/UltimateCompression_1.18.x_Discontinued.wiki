@@ -1,12 +1,13 @@
 # All available crafting recipes in Ultimate Compression
-## Raw Ore Blocks
+## Blocks
+### Raw Ore Blocks
 * 9x Compressed Raw Copper -> Compressed Block of Raw Copper
 * 9x Compressed Raw Iron -> Compressed Block of Raw Iron
 * 9x Compressed Raw Gold -> Compressed Block of Raw Gold
 
 ![CraftingRawCopperBlock](https://user-images.githubusercontent.com/33451969/157905588-d5fe7307-da37-44a1-9e42-7ac5a388bcab.gif)
 
-## Material Blocks
+### Material Blocks
 * 9x Compressed Coal -> Compressed Block of Coal
 * 9x Compressed Copper Ingot -> Compressed Block of Copper
 * 9x Compressed Iron Ingot -> Compressed Block of Iron
@@ -19,12 +20,12 @@
 
 ![CraftingCoalBlock](https://user-images.githubusercontent.com/33451969/157910286-cff13936-876b-46a9-ae5b-149559db2916.gif)
 
-## Miscellaneous
+### Miscellaneous
 * 9x Obsidian -> Compressed Obsidian
 
 ![CraftingObsidianBlock](https://user-images.githubusercontent.com/33451969/157919771-d75c0117-a578-40cd-8307-6d716ad96755.png)
 
-## Logs
+### Logs
 * 9x Acacia Log -> Compressed Acacia Log
 * 9x Birch Log -> Compressed Birch Log
 * 9x Dark Oak Log -> Compressed Dark Oak Log
@@ -36,7 +37,7 @@
 
 ![CraftingAcaciaLog](https://user-images.githubusercontent.com/33451969/158029850-8d4082c5-a2e7-491f-ab02-8423ba32bd6b.gif)
 
-## Planks
+### Planks
 * 9x Acacia Planks -> Compressed Acacia Planks 
 * 9x Birch Planks -> Compressed Birch Planks 
 * 9x Dark Oak Planks -> Compressed Dark Oak Planks 
