@@ -10,7 +10,7 @@
 * [Items](https://github.com/VoidCallerZ/UltimateCompression_1.18.x/wiki/Crafting-Recipes#items)
   * [Ingots](https://github.com/VoidCallerZ/UltimateCompression_1.18.x/wiki/Crafting-Recipes#ingots-not-available-without-additional-mods-as-vanilla-crafting-overrides-these-recipes)
   * [Raw Food](https://github.com/VoidCallerZ/UltimateCompression_1.18.x/wiki/Crafting-Recipes#raw-food)
-  * [Miscellaneous Food](https://github.com/VoidCallerZ/UltimateCompression_1.18.x/wiki/Crafting-Recipes#miscellaneous -food)
+  * [Miscellaneous Food](https://github.com/VoidCallerZ/UltimateCompression_1.18.x/wiki/Crafting-Recipes#miscellaneous-food)
 
 ## Blocks
 ### Raw Ore Blocks
