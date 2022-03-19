@@ -1,4 +1,17 @@
 # All available crafting recipes in Ultimate Compression
+
+## Table of Contents
+* [Blocks](https://github.com/VoidCallerZ/UltimateCompression_1.18.x/wiki/Crafting-Recipes#blocks)
+  * [Raw Ore Blocks](https://github.com/VoidCallerZ/UltimateCompression_1.18.x/wiki/Crafting-Recipes#raw-ore-blocks)
+  * [Material Blocks](https://github.com/VoidCallerZ/UltimateCompression_1.18.x/wiki/Crafting-Recipes#material-blocks)
+  * [Miscellaneous](https://github.com/VoidCallerZ/UltimateCompression_1.18.x/wiki/Crafting-Recipes#miscellaneous)
+  * [Logs](https://github.com/VoidCallerZ/UltimateCompression_1.18.x/wiki/Crafting-Recipes#logs)
+  * [Planks](https://github.com/VoidCallerZ/UltimateCompression_1.18.x/wiki/Crafting-Recipes#planks)
+* [Items](https://github.com/VoidCallerZ/UltimateCompression_1.18.x/wiki/Crafting-Recipes#items)
+  * [Ingots](https://github.com/VoidCallerZ/UltimateCompression_1.18.x/wiki/Crafting-Recipes#ingots-not-available-without-additional-mods-as-vanilla-crafting-overrides-these-recipes)
+  * [Raw Food](https://github.com/VoidCallerZ/UltimateCompression_1.18.x/wiki/Crafting-Recipes#raw-food)
+  * [Miscellaneous Food](https://github.com/VoidCallerZ/UltimateCompression_1.18.x/wiki/Crafting-Recipes#miscellaneous -food)
+
 ## Blocks
 ### Raw Ore Blocks
 * 9x Compressed Raw Copper -> Compressed Block of Raw Copper
