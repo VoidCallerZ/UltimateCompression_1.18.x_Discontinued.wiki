@@ -50,6 +50,19 @@
 ![CraftingAcaciaPlanks](https://user-images.githubusercontent.com/33451969/158033081-257a28d3-6f68-4a10-be8b-aa51d9607e59.gif)
 
 ## Items
+### Ingots (not available without additional mods as vanilla crafting overrides these recipes)
+* 9x Coal = Compressed Coal
+* 9x Copper Ingot = Compressed Copper Ingot
+* 9x Iron Ingot = Compressed Iron Ingot
+* 9x Gold Ingot = Compressed Gold Ingot
+* 9x Diamond = Compressed Diamond
+* 9x Emerald = Compressed Emerald
+* 9x Lapis Lazuli = Compressed Lapis Lazuli
+* 9x Redstone = Compressed Redstone
+* 9x Netherite Ingot = Compressed Netherite Ingot
+
+![output](https://user-images.githubusercontent.com/33451969/159134907-0cfbee51-de3f-4222-bd50-be8bca6c9827.gif)
+
 ### Raw Food
 * 4x Apple = Compressed Apple
 * 4x Beef = Compressed Beef
@@ -74,5 +87,10 @@
 
 ![output](https://user-images.githubusercontent.com/33451969/159132886-a53925a7-cb6c-4d90-b2d2-05aac01bf4bc.gif)
 
+### Miscellaneous Food
+* 4x Golden Apple = Compressed Golden Apple
+* 4x Poisonous Potato = Compressed Poisonous Potato
+* 4x Rotten Flesh = Compressed Rotten Flesh
+* 4x Spider Eye = Compressed Spider Eye
 
-
+![output](https://user-images.githubusercontent.com/33451969/159135166-9bcbdc09-c503-4a12-8bbc-39cf20d49700.gif)
