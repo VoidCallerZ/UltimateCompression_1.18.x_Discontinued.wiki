@@ -49,5 +49,30 @@
 
 ![CraftingAcaciaPlanks](https://user-images.githubusercontent.com/33451969/158033081-257a28d3-6f68-4a10-be8b-aa51d9607e59.gif)
 
+## Items
+### Raw Food
+* 4x Apple = Compressed Apple
+* 4x Beef = Compressed Beef
+* 4x Beetroot = Compressed Beetroot 
+* 4x Bread = Compressed Bread 
+* 4x Carrot = Compressed Carrot 
+* 4x Chicken = Compressed Chicken 
+* 4x Cod = Compressed Cod 
+* 4x Cookie = Compressed Cookie 
+* 4x Dried Kelp = Compressed Dried Kelp 
+* 4x Glow Berries = Compressed Glow Berries
+* 4x Melon Slice = Compressed Melon Slice
+* 4x Mutton = Compressed Mutton 
+* 4x Porkchop = Compressed Porkchop 
+* 4x Potato = Compressed Potato 
+* 4x Pufferfish = Compressed Pufferfish 
+* 4x Pumpkin Pie = Compressed Pumpkin Pie
+* 4x Rabbit = Compressed Rabbit 
+* 4x Salmon = Compressed Salmon 
+* 4x Sweet Berries = Compressed Sweet Berries
+* 4x Tropical Fish = Compressed Tropical Fish
+
+![output](https://user-images.githubusercontent.com/33451969/159132886-a53925a7-cb6c-4d90-b2d2-05aac01bf4bc.gif)
+
 
 
