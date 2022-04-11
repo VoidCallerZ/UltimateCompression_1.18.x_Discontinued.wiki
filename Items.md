@@ -61,6 +61,7 @@
 
 ![CompressedMiscFoods](https://user-images.githubusercontent.com/33451969/157698945-fd6f173a-7b5f-481e-b25f-4128120618f3.png)
 
+## Single Items
 ### Arrows
 * Compressed Arrow (Increased damage)
 * Compressed Spectral Arrow (Increased damage and glow duration)
