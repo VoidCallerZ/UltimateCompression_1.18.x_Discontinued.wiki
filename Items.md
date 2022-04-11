@@ -61,4 +61,16 @@
 
 ![CompressedMiscFoods](https://user-images.githubusercontent.com/33451969/157698945-fd6f173a-7b5f-481e-b25f-4128120618f3.png)
 
+### Arrows
+* Compressed Arrow (Increased damage)
+* Compressed Spectral Arrow (Increased damage and glow duration)
+* Compressed Tipped Arrow (Currently unobtainable due to Forge limitations!)
 
+![CompressedArrows](https://user-images.githubusercontent.com/33451969/162788849-c2920e08-d133-4cbc-98a1-db1d636e8486.png)
+
+### Other
+* Compressed Flint
+* Compressed Quartz
+* Compressed Stick
+
+![CompressedSingleItems](https://user-images.githubusercontent.com/33451969/162790160-9ca5f7ae-c3a0-4d27-8b8d-3ebb30c88afb.png)
