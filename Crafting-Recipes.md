@@ -62,6 +62,17 @@
 
 ![CraftingAcaciaPlanks](https://user-images.githubusercontent.com/33451969/158033081-257a28d3-6f68-4a10-be8b-aa51d9607e59.gif)
 
+### Nether
+* 9x Basalt -> Compressed Basalt
+* 9x Blackstone -> Compressed Blackstone
+* 9x Block of Quartz -> Compressed Block of Quartz
+* 9x Glowstone -> Compressed Glowstone
+* 9x Magma Block -> Compressed Magma Block
+* 9x Soul Sand -> Compressed Soul Sand
+* 9x Soul Soil -> Compressed Soul Soil
+
+![output](https://user-images.githubusercontent.com/33451969/162803577-6f0aa721-b5fc-48f6-9e53-7466b3f24f34.gif)
+
 ## Items
 ### Ingots (not available without additional mods as vanilla crafting overrides these recipes)
 * 9x Coal = Compressed Coal
