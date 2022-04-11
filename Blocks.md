@@ -9,8 +9,10 @@
 * (Deepslate) Compressed Emerald Ore
 * (Deepslate) Compressed Lapis Lazuli Ore
 * (Deepslate) Compressed Redstone Ore
+* Compressed Nether Gold Ore
+* Compressed Nether Quartz Ore
 
-![CompressedOres](https://user-images.githubusercontent.com/33451969/157676568-ecc6d1f2-6c73-4fcc-8689-8c915ca2ee0f.png)
+![CompressedOres](https://user-images.githubusercontent.com/33451969/162780463-8dca04ee-e468-4347-bc7a-6eb08bef0fd1.png)
 
 ## Raw Ore
 * Compressed Block of Raw Copper
@@ -67,3 +69,14 @@
 * Compressed Tuff
 
 ![CompressedBasics](https://user-images.githubusercontent.com/33451969/157679781-e588a35b-559a-41de-be5b-90dc13cb3c5d.png)
+
+## Nether
+* Compressed Basalt
+* Compressed Blackstone
+* Compressed Glowstone
+* Compressed Magma Block
+* Compressed Quartz Block
+* Compressed Soul Sand
+* Compressed Soul Soil
+
+![CompressedNetherBlocks](https://user-images.githubusercontent.com/33451969/162786016-41618b2f-c05f-4726-9b46-09deaf7545d8.png)
