@@ -75,46 +75,54 @@
 
 ## Items
 ### Ingots (not available without additional mods as vanilla crafting overrides these recipes)
-* 9x Coal = Compressed Coal
-* 9x Copper Ingot = Compressed Copper Ingot
-* 9x Iron Ingot = Compressed Iron Ingot
-* 9x Gold Ingot = Compressed Gold Ingot
-* 9x Diamond = Compressed Diamond
-* 9x Emerald = Compressed Emerald
-* 9x Lapis Lazuli = Compressed Lapis Lazuli
-* 9x Redstone = Compressed Redstone
-* 9x Netherite Ingot = Compressed Netherite Ingot
+* 9x Coal -> Compressed Coal
+* 9x Copper Ingot -> Compressed Copper Ingot
+* 9x Iron Ingot -> Compressed Iron Ingot
+* 9x Gold Ingot -> Compressed Gold Ingot
+* 9x Diamond -> Compressed Diamond
+* 9x Emerald -> Compressed Emerald
+* 9x Lapis Lazuli -> Compressed Lapis Lazuli
+* 9x Redstone -> Compressed Redstone
+* 9x Netherite Ingot -> Compressed Netherite Ingot
 
 ![output](https://user-images.githubusercontent.com/33451969/159134907-0cfbee51-de3f-4222-bd50-be8bca6c9827.gif)
 
 ### Raw Food
-* 4x Apple = Compressed Apple
-* 4x Beef = Compressed Beef
-* 4x Beetroot = Compressed Beetroot 
-* 4x Bread = Compressed Bread 
-* 4x Carrot = Compressed Carrot 
-* 4x Chicken = Compressed Chicken 
-* 4x Cod = Compressed Cod 
-* 4x Cookie = Compressed Cookie 
-* 4x Dried Kelp = Compressed Dried Kelp 
-* 4x Glow Berries = Compressed Glow Berries
-* 4x Melon Slice = Compressed Melon Slice
-* 4x Mutton = Compressed Mutton 
-* 4x Porkchop = Compressed Porkchop 
-* 4x Potato = Compressed Potato 
-* 4x Pufferfish = Compressed Pufferfish 
-* 4x Pumpkin Pie = Compressed Pumpkin Pie
-* 4x Rabbit = Compressed Rabbit 
-* 4x Salmon = Compressed Salmon 
-* 4x Sweet Berries = Compressed Sweet Berries
-* 4x Tropical Fish = Compressed Tropical Fish
+* 4x Apple -> Compressed Apple
+* 4x Beef -> Compressed Beef
+* 4x Beetroot -> Compressed Beetroot 
+* 4x Bread -> Compressed Bread 
+* 4x Carrot -> Compressed Carrot 
+* 4x Chicken -> Compressed Chicken 
+* 4x Cod -> Compressed Cod 
+* 4x Cookie -> Compressed Cookie 
+* 4x Dried Kelp -> Compressed Dried Kelp 
+* 4x Glow Berries -> Compressed Glow Berries
+* 4x Melon Slice -> Compressed Melon Slice
+* 4x Mutton -> Compressed Mutton 
+* 4x Porkchop -> Compressed Porkchop 
+* 4x Potato -> Compressed Potato 
+* 4x Pufferfish -> Compressed Pufferfish 
+* 4x Pumpkin Pie -> Compressed Pumpkin Pie
+* 4x Rabbit -> Compressed Rabbit 
+* 4x Salmon -> Compressed Salmon 
+* 4x Sweet Berries -> Compressed Sweet Berries
+* 4x Tropical Fish -> Compressed Tropical Fish
 
 ![output](https://user-images.githubusercontent.com/33451969/159132886-a53925a7-cb6c-4d90-b2d2-05aac01bf4bc.gif)
 
 ### Miscellaneous Food
-* 4x Golden Apple = Compressed Golden Apple
-* 4x Poisonous Potato = Compressed Poisonous Potato
-* 4x Rotten Flesh = Compressed Rotten Flesh
-* 4x Spider Eye = Compressed Spider Eye
+* 4x Golden Apple -> Compressed Golden Apple
+* 4x Poisonous Potato -> Compressed Poisonous Potato
+* 4x Rotten Flesh -> Compressed Rotten Flesh
+* 4x Spider Eye -> Compressed Spider Eye
 
 ![output](https://user-images.githubusercontent.com/33451969/159135166-9bcbdc09-c503-4a12-8bbc-39cf20d49700.gif)
+
+### Vanilla Torch & Soul Torch
+* 1x Compressed Coal, 1x Compressed Stick -> 36x Torch
+* 1x Compressed Coal, 1x Compressed Stick, 1x Compressed Soul Sand -> 36x Soul Torch
+
+![TorchRecipe](https://user-images.githubusercontent.com/33451969/162806334-2c6067e5-6fd9-4e27-a4fb-f817832c9a6b.png)
+![SoulTorchRecipe](https://user-images.githubusercontent.com/33451969/162806340-6849730b-43ee-46c6-9d6a-591e52faf4fd.png)
+
