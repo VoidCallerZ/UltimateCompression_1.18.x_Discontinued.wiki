@@ -123,7 +123,5 @@
 * 1x Compressed Coal, 1x Compressed Stick -> 36x Torch
 * 1x Compressed Coal, 1x Compressed Stick, 1x Compressed Soul Sand -> 36x Soul Torch
 
-![TorchRecipe](https://user-images.githubusercontent.com/33451969/162806668-312e62a1-adc5-4d38-b267-7b3da43675b1.png)
-![SoulTorchRecipe](https://user-images.githubusercontent.com/33451969/162806678-04c29c23-974c-408b-bb88-cc27aa54be00.png)
-
-
+![TorchRecipe](https://user-images.githubusercontent.com/33451969/162808180-6ddb88ed-414a-44c5-b680-d502e3b2c5ff.png)
+![SoulTorchRecipe](https://user-images.githubusercontent.com/33451969/162808192-3a43d83a-5d71-4471-8d51-7db727f6bca0.png)
