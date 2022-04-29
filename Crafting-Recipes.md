@@ -62,6 +62,29 @@
 
 ![CraftingAcaciaPlanks](https://user-images.githubusercontent.com/33451969/158033081-257a28d3-6f68-4a10-be8b-aa51d9607e59.gif)
 
+## Concrete
+* Compressed Concrete
+* Compressed Concrete Powder
+  * Black
+  * Blue
+  * Brown
+  * Cyan
+  * Gray
+  * Green
+  * Light Blue
+  * Light Gray
+  * Lime
+  * Magenta
+  * Orange
+  * Pink
+  * Purple
+  * Red
+  * White
+  * Yellow
+
+![output](https://user-images.githubusercontent.com/33451969/165990316-be05e096-8814-4baa-81e5-547a47c139b5.gif)
+![output](https://user-images.githubusercontent.com/33451969/165990427-d5618f13-bf2f-4b2a-bb6a-7109e732b5b7.gif)
+
 ### Nether
 * 9x Basalt -> Compressed Basalt
 * 9x Blackstone -> Compressed Blackstone
