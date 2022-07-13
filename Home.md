@@ -14,4 +14,4 @@ Ultimate Compression is a mod created by VoidCallerZ. The main purpose of this m
 * [Tools](https://github.com/VoidCallerZ/UltimateCompression_1.18.1/wiki/Tools)
   * [Hoe Saturation Buff](https://github.com/VoidCallerZ/UltimateCompression_1.18.1/wiki/Hoe-Saturation-Buff)
 * [Crafting Recipes](https://github.com/VoidCallerZ/UltimateCompression_1.18.1/wiki/Crafting-Recipes)
-* [Compressor](https://github.com/VoidCallerZ/UltimateCompression_1.18.x/wiki/Home)
+* [Compressor](https://github.com/VoidCallerZ/UltimateCompression_1.18.x/wiki/Compressor-Block)
