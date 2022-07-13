@@ -98,8 +98,6 @@
 
 ## Items
 ### Ingots
-
-(these crafting recipes only work with additional mods, use the compressor instead: [Compressor Block](https://github.com/VoidCallerZ/UltimateCompression_1.18.x/wiki/Compressor-Block))
 * 9x Coal -> Compressed Coal
 * 9x Copper Ingot -> Compressed Copper Ingot
 * 9x Iron Ingot -> Compressed Iron Ingot
